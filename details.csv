@@ -1,0 +1,21 @@
+﻿element,runningmeter
+WE,400
+WE,600
+WE,800
+WE,1000
+WE,1200
+GE ,400
+GE ,600
+GE ,800
+GE ,1000
+GE ,1200
+TE Aluminium,400
+TE Aluminium,600
+TE Aluminium,800
+TE Aluminium,1000
+TE Aluminium,1200
+TE Wood,400
+TE Wood,600
+TE Wood,800
+TE Wood,1000
+TE Wood,1200

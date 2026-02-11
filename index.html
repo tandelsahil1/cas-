@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CAS Room Configurator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>CAS Room Configurator</h1>
+    <div id="status" class="status">Loading CSV…</div>
+  </header>
+
+  <main class="layout">
+    <!-- LEFT (30%) -->
+    <section class="left">
+      <div class="card">
+        <h2>Room Inputs</h2>
+
+        <div class="grid2">
+          <label>
+            Width (mm)
+            <input id="widthInput" type="number" min="1" placeholder="e.g. 3600" />
+          </label>
+          <label>
+            Length (mm)
+            <input id="lengthInput" type="number" min="1" placeholder="e.g. 4800" />
+          </label>
+        </div>
+
+        <label class="full">
+          Height
+          <select id="heightSelect">
+            <option value="2270">2270</option>
+            <option value="2470">2470</option>
+          </select>
+        </label>
+
+        <div class="hint">
+          Sides: <b>a</b> (top), <b>b</b> (right), <b>c</b> (bottom), <b>d</b> (left)
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>2D Room</h2>
+        <div id="roomWrap" class="roomWrap">
+          <!-- SVG inserted by JS -->
+        </div>
+      </div>
+    </section>
+    <!-- RIGHT (70%) -->
+    <section class="right">
+      <div class="card">
+        <div class="rowBetween">
+          <h2>Perimeter & Modules</h2>
+          <div class="row">
+            <button id="addModuleBtn" class="btn" type="button">+ Add Module</button>
+            <button id="resetBtn" class="btn secondary" type="button">Reset</button>
+          </div>
+        </div>
+
+        <div id="modulesRoot"></div>
+      </div>
+
+      <div class="card">
+        <h2>Results</h2>
+        <div id="resultsRoot"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
